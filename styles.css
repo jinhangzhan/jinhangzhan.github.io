@@ -123,7 +123,7 @@ h1 {
 .contact-links a {
   display: grid;
   place-items: center;
-  flex: 0 0 2.75rem;
+  flex: 0 1 2.75rem;
   height: 2.75rem;
   border-radius: .3rem;
 }
